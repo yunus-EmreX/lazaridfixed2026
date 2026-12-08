@@ -1,0 +1,423 @@
+================================================================================
+SUPPLEMENTARY DATA: METHODOLOGICAL AUDIT OF ANATOLIAN TURKISH qpAdm MODELING
+================================================================================
+
+--- 1A. EXCLUDED SAMPLES (n = 15) | f4(Mbuti, Han; Ind_i, ImperialRoman) > 0.0002986626 ---
+             pop3          est           se         z
+    Adana23136.HO 0.0030032200 0.0003861472 7.7773963
+    Adana23108.HO 0.0022446219 0.0003876984 5.7896082
+    Adana23147.HO 0.0016817853 0.0003575681 4.7033978
+    Adana23113.HO 0.0011933256 0.0003734188 3.1956759
+ Istanbul15781.HO 0.0011832196 0.0004047105 2.9236199
+  Kayseri23271.HO 0.0008438373 0.0003502197 2.4094514
+ Istanbul20040.HO 0.0008174293 0.0003657612 2.2348718
+    Adana23114.HO 0.0007268524 0.0003759005 1.9336300
+  Kayseri24075.HO 0.0007038940 0.0003727645 1.8883075
+    Adana23133.HO 0.0006517425 0.0003768450 1.7294708
+    Adana23117.HO 0.0005232401 0.0003602167 1.4525702
+  Kayseri24276.HO 0.0004827079 0.0003785517 1.2751440
+   S_Turkish-1.DG 0.0004550288 0.0003696059 1.2311187
+  Kayseri24392.HO 0.0003099093 0.0003729633 0.8309377
+  Kayseri23549.HO 0.0003014053 0.0003942642 0.7644754
+
+--- 1B. RETAINED ANATOLIAN TURKISH SAMPLES (n = 33) ---
+              pop3           est           se
+   Kayseri24266.HO  2.739790e-04 0.0003796917
+   Kayseri24402.HO  2.544937e-04 0.0003756078
+     Adana23150.HO  2.052963e-04 0.0003841087
+  Istanbul19810.HO  1.473203e-04 0.0003840487
+   Kayseri23892.HO  1.320151e-04 0.0003859419
+   Kayseri24032.HO  8.327023e-05 0.0003718101
+  Istanbul25098.HO  2.139898e-05 0.0003730067
+  Istanbul20010.HO  1.811989e-05 0.0004001047
+     Adana23144.HO  1.366254e-05 0.0004102337
+   Kayseri23967.HO -1.354056e-04 0.0003814801
+  Istanbul25081.HO -1.495164e-04 0.0003806375
+    S_Turkish-2.DG -1.539395e-04 0.0003616385
+     Aydin18636.HO -2.072161e-04 0.0003768474
+  Istanbul19185.HO -3.622713e-04 0.0003792510
+     Adana23112.HO -3.828364e-04 0.0004057073
+     Aydin18112.HO -4.087006e-04 0.0003968971
+   Turkish9BA57.HO -4.139847e-04 0.0003658309
+   Turkish7BA57.HO -5.124627e-04 0.0003852533
+ Balikesir16790.HO -5.281492e-04 0.0004093492
+  Istanbul17778.HO -5.771535e-04 0.0003831932
+ Balikesir16653.HO -6.222044e-04 0.0003993777
+     Aydin18873.HO -6.443854e-04 0.0003912466
+  Istanbul25095.HO -7.218130e-04 0.0003619843
+   Turkish8BA62.HO -7.256884e-04 0.0003545238
+ Balikesir16675.HO -1.034228e-03 0.0003889120
+     Aydin18419.HO -1.090903e-03 0.0003967519
+     Aydin18483.HO -1.095222e-03 0.0003883475
+ Balikesir17006.HO -1.189555e-03 0.0003773586
+   Turkish4BA57.HO -1.218570e-03 0.0003721647
+     Aydin18784.HO -1.268141e-03 0.0003853785
+ Balikesir16887.HO -1.478063e-03 0.0003817183
+  Istanbul19708.HO -1.550744e-03 0.0003765025
+     Aydin18596.HO -1.654922e-03 0.0003814274
+           z
+  0.72158277
+  0.67755164
+  0.53447442
+  0.38359803
+  0.34205948
+  0.22395901
+  0.05736890
+  0.04528786
+  0.03330429
+ -0.35494797
+ -0.39280521
+ -0.42567223
+ -0.54986756
+ -0.95522828
+ -0.94362690
+ -1.02973941
+ -1.13162861
+ -1.33019696
+ -1.29021681
+ -1.50616848
+ -1.55793480
+ -1.64700578
+ -1.99404518
+ -2.04693873
+ -2.65928574
+ -2.74958464
+ -2.82021233
+ -3.15232012
+ -3.27427535
+ -3.29063867
+ -3.87212927
+ -4.11881384
+ -4.33876057
+
+================================================================================
+--- 2A. RAW qpAdm OUTPUT: MODEL 1 (Unfiltered n=48, Han Proxy - Biased) ---
+================================================================================
+# A tibble: 2 × 5
+  target  left                    weight      se     z
+  <chr>   <chr>                    <dbl>   <dbl> <dbl>
+1 Turkish Turkey_Medieval_Byzant… 0.905  0.00412 219. 
+2 Turkish Han                     0.0951 0.00412  23.1
+# A tibble: 3 × 13
+  pat      wt   dof  chisq         p f4rank
+  <chr> <dbl> <dbl>  <dbl>     <dbl>  <dbl>
+1 00        0     2   10.7 4.65e-  3      1
+2 01        1     3  493.  1.74e-106      0
+3 10        1     3 6153.  0              0
+# ℹ 7 more variables:
+#   Turkey_Medieval_Byzantine <dbl>, Han <dbl>,
+#   feasible <lgl>, best <lgl>, dofdiff <dbl>,
+#   chisqdiff <dbl>, p_nested <dbl>
+
+================================================================================
+--- 2B. RAW qpAdm OUTPUT: MODEL 2 (Unfiltered n=48, Turkmen Proxy - Baseline) ---
+================================================================================
+# A tibble: 2 × 5
+  target  left                     weight     se     z
+  <chr>   <chr>                     <dbl>  <dbl> <dbl>
+1 Turkish Turkey_Medieval_Byzanti…  0.697 0.0113  61.5
+2 Turkish Turkmen                   0.303 0.0113  26.7
+# A tibble: 3 × 13
+  pat      wt   dof   chisq         p f4rank
+  <chr> <dbl> <dbl>   <dbl>     <dbl>  <dbl>
+1 00        0     2    3.24 1.98e-  1      1
+2 01        1     3  644.   2.56e-139      0
+3 10        1     3 1168.   5.85e-253      0
+# ℹ 7 more variables:
+#   Turkey_Medieval_Byzantine <dbl>, Turkmen <dbl>,
+#   feasible <lgl>, best <lgl>, dofdiff <dbl>,
+#   chisqdiff <dbl>, p_nested <dbl>
+
+================================================================================
+--- 2C. RAW qpAdm OUTPUT: MODEL 3 (Filtered n=33, Turkmen Proxy - Sensitivity) ---
+================================================================================
+# A tibble: 2 × 5
+  target                 left      weight     se     z
+  <chr>                  <chr>      <dbl>  <dbl> <dbl>
+1 Turkish_Anatolia_Clean Turkey_M…  0.643 0.0122  52.6
+2 Turkish_Anatolia_Clean Turkmen    0.357 0.0122  29.1
+# A tibble: 3 × 13
+  pat      wt   dof  chisq         p f4rank
+  <chr> <dbl> <dbl>  <dbl>     <dbl>  <dbl>
+1 00        0     2   7.39 2.48e-  2      1
+2 01        1     3 798.   1.09e-172      0
+3 10        1     3 983.   8.53e-213      0
+# ℹ 7 more variables:
+#   Turkey_Medieval_Byzantine <dbl>, Turkmen <dbl>,
+#   feasible <lgl>, best <lgl>, dofdiff <dbl>,
+#   chisqdiff <dbl>, p_nested <dbl>
+
+================================================================================
+--- 3A. SOURCE POPULATIONS & EXACT SAMPLE IDs ---
+================================================================================
+Turkmen Proxy (n = 8):
+[1] "UZB178_turkmen.HO" "UZB180_turkmen.HO"
+[3] "UZB102_turkmen.HO" "UZB105_turkmen.HO"
+[5] "UZB111_turkmen.HO" "UZB150_turkmen.HO"
+[7] "Turkmens1.SG"      "Turkmens2.SG"     
+
+Turkey_Medieval_Byzantine (n = 34):
+ [1] "I8366.AG"    "I8367.AG"    "I8371.AG"   
+ [4] "I14645.AG"   "I14648.AG"   "I14651.AG"  
+ [7] "I14821.AG"   "I14822.AG"   "I14824.AG"  
+[10] "I14831.AG"   "I14832.AG"   "I14833.AG"  
+[13] "I14839.AG"   "I14840.AG"   "I14842.AG"  
+[16] "I14843.AG"   "I16571.AG"   "I20140.AG"  
+[19] "I20141.AG"   "I20142.AG"   "I20143.AG"  
+[22] "I20144.AG"   "I20145.AG"   "I20147.AG"  
+[25] "I20574.AG"   "I20146.AG"   "I8368.AG"   
+[28] "I8370.AG"    "I8373.AG"    "I8369.AG.TW"
+[31] "I8369.AG"    "I8369.TW"    "I8366.AG.TW"
+[34] "I8366.TW"   
+
+================================================================================
+--- 3B. OUTGROUP (RIGHT) POPULATIONS & SAMPLE COUNTS ---
+================================================================================
+
+               Ami                Han 
+                12                153 
+             Mbuti Russia_Kostenki_UP 
+                25                  3 
+            Yoruba 
+                45 
+
+Full Outgroup Individual IDs:
+                 V1                    V2
+ Russia_Kostenki_UP         Kostenki14.SG
+              Mbuti          HGDP00449.HO
+              Mbuti          HGDP00462.HO
+              Mbuti          HGDP00463.HO
+              Mbuti          HGDP00467.HO
+              Mbuti          HGDP00474.HO
+              Mbuti          HGDP00476.HO
+              Mbuti          HGDP00478.HO
+                Han          HGDP00774.HO
+                Han          HGDP00775.HO
+                Han          HGDP00776.HO
+                Han          HGDP00777.HO
+                Han          HGDP00779.HO
+                Han          HGDP00780.HO
+                Han          HGDP00781.HO
+                Han          HGDP00782.HO
+                Han          HGDP00783.HO
+                Han          HGDP00784.HO
+                Han          HGDP00785.HO
+                Han          HGDP00786.HO
+                Han          HGDP00811.HO
+                Han          HGDP00812.HO
+                Han          HGDP00813.HO
+                Han          HGDP00814.HO
+                Han          HGDP00815.HO
+                Han          HGDP00817.HO
+                Han          HGDP00818.HO
+                Han          HGDP00819.HO
+                Han          HGDP00820.HO
+                Han          HGDP00821.HO
+                Han          HGDP00822.HO
+             Yoruba          HGDP00920.HO
+             Yoruba          HGDP00924.HO
+             Yoruba          HGDP00925.HO
+             Yoruba          HGDP00926.HO
+             Yoruba          HGDP00928.HO
+             Yoruba          HGDP00929.HO
+             Yoruba          HGDP00930.HO
+             Yoruba          HGDP00931.HO
+             Yoruba          HGDP00932.HO
+             Yoruba          HGDP00933.HO
+             Yoruba          HGDP00934.HO
+             Yoruba          HGDP00935.HO
+             Yoruba          HGDP00936.HO
+             Yoruba          HGDP00937.HO
+             Yoruba          HGDP00938.HO
+             Yoruba          HGDP00939.HO
+             Yoruba          HGDP00940.HO
+             Yoruba          HGDP00941.HO
+             Yoruba          HGDP00942.HO
+             Yoruba          HGDP00943.HO
+             Yoruba          HGDP00944.HO
+                Han          HGDP00971.HO
+                Han          HGDP00972.HO
+                Han          HGDP00973.HO
+                Han          HGDP00974.HO
+                Han          HGDP00975.HO
+                Han          HGDP00976.HO
+                Han          HGDP00977.HO
+              Mbuti          HGDP00982.HO
+              Mbuti          HGDP00984.HO
+                Han          HGDP01021.HO
+                Han          HGDP01023.HO
+                Han          HGDP01024.HO
+              Mbuti          HGDP01081.HO
+                Han          HGDP01287.HO
+                Han          HGDP01288.HO
+                Han          HGDP01289.HO
+                Han          HGDP01290.HO
+                Han          HGDP01291.HO
+                Han          HGDP01292.HO
+                Han          HGDP01293.HO
+                Han          HGDP01294.HO
+                Han          HGDP01295.HO
+                Han          HGDP01296.HO
+                Ami            NA13613.HO
+                Ami            NA13614.HO
+                Ami            NA13607.HO
+                Ami            NA13615.HO
+                Ami            NA13608.HO
+                Ami            NA13616.HO
+                Ami            NA13609.HO
+                Ami            NA13610.HO
+                Ami            NA13611.HO
+                Ami            NA13612.HO
+                Han            Han1994.HO
+                Han            Han1207.HO
+                Han            Han1235.HO
+                Han            Han1415.HO
+                Han            Han1432.HO
+                Han            Han1434.HO
+                Han            Han2087.HO
+                Han            Han2088.HO
+                Han             Han894.HO
+                Han            Han1226.HO
+                Han            Han1243.HO
+                Han            Han1713.HO
+                Han            Han1714.HO
+                Han             Han788.HO
+                Han             Han789.HO
+                Han             Han874.HO
+                Han            Han2161.HO
+                Han            Han2162.HO
+                Han            Han1452.HO
+                Han            Han1962.HO
+                Han            Han2054.HO
+                Han            Han2057.HO
+                Han            Han2058.HO
+                Han            Han2076.HO
+                Han            Han2090.HO
+                Han               Han4.HO
+                Han              Han25.HO
+                Han             Han853.HO
+                Han            Han1329.HO
+                Han            Han1616.HO
+                Han            Han1840.HO
+                Han            Han1896.HO
+                Han            Han1916.HO
+                Han            Han1978.HO
+                Han              Han24.HO
+                Han             Han496.HO
+                Han             Han115.HO
+                Han             Han790.HO
+                Han             Han855.HO
+                Han            Han1603.HO
+                Han            Han1843.HO
+                Han            Han1897.HO
+                Han            Han1899.HO
+                Han            Han1970.HO
+                Han            Han1709.HO
+                Han            Han1917.HO
+                Han            Han2044.HO
+                Han            Han2145.HO
+                Han            Han2147.HO
+                Han            Han2151.HO
+                Han            Han2155.HO
+                Han              Han53.HO
+                Han             Han192.HO
+                Han             Han278.HO
+                Han             Han605.HO
+                Han             Han993.HO
+                Han             Han220.HO
+                Han             Han516.HO
+                Han            Han1968.HO
+                Han            Han2150.HO
+                Han            Han1467.HO
+                Han            Han1619.HO
+                Han            Han1900.HO
+                Han            Han1934.HO
+ Russia_Kostenki_UP   Kostenki12.AG.BY.AA
+ Russia_Kostenki_UP Kostenki14_d.AG.BY.AA
+                Han            B_Han-3.DG
+              Mbuti          B_Mbuti-4.DG
+             Yoruba         B_Yoruba-3.DG
+                Ami            S_Ami-1.DG
+                Ami            S_Ami-2.DG
+                Han            S_Han-1.DG
+                Han            S_Han-2.DG
+              Mbuti          S_Mbuti-1.DG
+              Mbuti          S_Mbuti-2.DG
+              Mbuti          S_Mbuti-3.DG
+             Yoruba         S_Yoruba-1.DG
+             Yoruba         S_Yoruba-2.DG
+              Mbuti          HGDP00449.DG
+              Mbuti          HGDP00456.DG
+              Mbuti          HGDP00462.DG
+              Mbuti          HGDP00463.DG
+              Mbuti          HGDP00467.DG
+              Mbuti          HGDP00474.DG
+              Mbuti          HGDP00476.DG
+              Mbuti          HGDP00478.DG
+                Han          HGDP00774.DG
+                Han          HGDP00775.DG
+                Han          HGDP00776.DG
+                Han          HGDP00777.DG
+                Han          HGDP00778.DG
+                Han          HGDP00779.DG
+                Han          HGDP00780.DG
+                Han          HGDP00781.DG
+                Han          HGDP00782.DG
+                Han          HGDP00783.DG
+                Han          HGDP00784.DG
+                Han          HGDP00785.DG
+                Han          HGDP00786.DG
+                Han          HGDP00811.DG
+                Han          HGDP00812.DG
+                Han          HGDP00813.DG
+                Han          HGDP00814.DG
+                Han          HGDP00815.DG
+                Han          HGDP00817.DG
+                Han          HGDP00818.DG
+                Han          HGDP00819.DG
+                Han          HGDP00820.DG
+                Han          HGDP00821.DG
+                Han          HGDP00822.DG
+             Yoruba          HGDP00920.DG
+             Yoruba          HGDP00924.DG
+             Yoruba          HGDP00925.DG
+             Yoruba          HGDP00926.DG
+             Yoruba          HGDP00928.DG
+             Yoruba          HGDP00929.DG
+             Yoruba          HGDP00930.DG
+             Yoruba          HGDP00931.DG
+             Yoruba          HGDP00932.DG
+             Yoruba          HGDP00933.DG
+             Yoruba          HGDP00934.DG
+             Yoruba          HGDP00935.DG
+             Yoruba          HGDP00936.DG
+             Yoruba          HGDP00937.DG
+             Yoruba          HGDP00938.DG
+             Yoruba          HGDP00939.DG
+             Yoruba          HGDP00940.DG
+             Yoruba          HGDP00941.DG
+             Yoruba          HGDP00942.DG
+             Yoruba          HGDP00943.DG
+             Yoruba          HGDP00944.DG
+                Han          HGDP00971.DG
+                Han          HGDP00972.DG
+                Han          HGDP00973.DG
+                Han          HGDP00974.DG
+                Han          HGDP00975.DG
+                Han          HGDP00976.DG
+                Han          HGDP00977.DG
+              Mbuti          HGDP00982.DG
+              Mbuti          HGDP00984.DG
+                Han          HGDP01021.DG
+                Han          HGDP01023.DG
+              Mbuti          HGDP01081.DG
+                Han          HGDP01287.DG
+                Han          HGDP01288.DG
+                Han          HGDP01289.DG
+                Han          HGDP01290.DG
+                Han          HGDP01291.DG
+                Han          HGDP01292.DG
+                Han          HGDP01293.DG
+                Han          HGDP01294.DG
+                Han          HGDP01295.DG
+                Han          HGDP01296.DG
